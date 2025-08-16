@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background-color: rgb(2, 2, 44);
+  display: flex;
+  justify-content: space-between;
+}
+.header1 {
+  display: flex;
+  color: antiquewhite;
+  margin: 5px;
+  padding: 2px;
+}
+#p1 {
+  margin: 5px;
+  padding: 2px;
+}
+#p2 {
+  margin: 5px;
+  padding: 2px;
+}
+.header2 {
+  margin: 10px;
+  padding: 2px;
+  color: antiquewhite;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  margin: 5px;
+  padding: 2px;
+}
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px;
+  padding: 2px;
+  color: rgb(1, 1, 20);
+}
+.logic img {
+  width: 60px;
+}
+.logic p {
+  font-size: 1.3rem;
+}
+.logic {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
